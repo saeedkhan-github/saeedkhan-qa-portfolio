@@ -113,7 +113,7 @@ const experience = [
   {
     role: 'SQA Engineer',
     company: 'Hucu.ai',
-    date: 'APR 2022 — DEC 2025 · REMOTE',
+    date: 'APR 2022 — DEC 2024 · REMOTE',
     points: [
       'Exploratory, functional, smoke, and regression testing of web and mobile applications, from test design to execution.',
       'Built and ran automated E2E tests with Cypress, reducing repeated manual checks on core user flows.',
